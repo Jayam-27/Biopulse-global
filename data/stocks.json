@@ -2,117 +2,117 @@
   {
     "symbol": "MRNA",
     "name": "Moderna, Inc.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 256.73,
+    "price": 253.34,
     "currency": "USD",
-    "change_pct": 6.18
+    "change_pct": 4.78
   },
   {
     "symbol": "REGN",
     "name": "Regeneron Pharmaceuticals",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 1019.97,
+    "price": 1018.84,
     "currency": "USD",
-    "change_pct": 2.21
+    "change_pct": 2.1
   },
   {
     "symbol": "VRTX",
     "name": "Vertex Pharmaceuticals",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 543.68,
+    "price": 547.34,
     "currency": "USD",
-    "change_pct": 2.19
+    "change_pct": 2.88
   },
   {
     "symbol": "GILD",
     "name": "Gilead Sciences",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 174.32,
+    "price": 174.92,
     "currency": "USD",
-    "change_pct": 1.8
+    "change_pct": 2.15
   },
   {
     "symbol": "LLY",
     "name": "Eli Lilly and Company",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 1419.91,
+    "price": 1424.07,
     "currency": "USD",
-    "change_pct": 2.08
+    "change_pct": 2.38
   },
   {
     "symbol": "PFE",
     "name": "Pfizer Inc.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 28.77,
+    "price": 28.86,
     "currency": "USD",
-    "change_pct": 1.73
+    "change_pct": 2.05
   },
   {
     "symbol": "JNJ",
     "name": "Johnson & Johnson",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 267.6,
+    "price": 268.29,
     "currency": "USD",
-    "change_pct": 1.26
+    "change_pct": 1.53
   },
   {
     "symbol": "BIIB",
     "name": "Biogen Inc.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 301.65,
+    "price": 301.54,
     "currency": "USD",
     "change_pct": -1.78
   },
   {
     "symbol": "NVS",
     "name": "Novartis AG",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 155.91,
+    "price": 156.41,
     "currency": "USD",
-    "change_pct": 1.15
+    "change_pct": 1.48
   },
   {
     "symbol": "AZN",
     "name": "AstraZeneca plc",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 188.95,
+    "price": 189.13,
     "currency": "USD",
-    "change_pct": 1.8
+    "change_pct": 1.9
   },
   {
     "symbol": "ROG.SW",
     "name": "Roche Holding AG",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": false,
     "country": "Europe",
     "type": "stock",
@@ -123,29 +123,29 @@
   {
     "symbol": "GSK",
     "name": "GSK plc",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 51.82,
+    "price": 51.88,
     "currency": "USD",
-    "change_pct": 0.92
+    "change_pct": 1.03
   },
   {
     "symbol": "SNY",
     "name": "Sanofi",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 53.76,
+    "price": 53.77,
     "currency": "USD",
-    "change_pct": -0.66
+    "change_pct": -0.65
   },
   {
     "symbol": "SUNPHARMA.NS",
     "name": "Sun Pharmaceutical Industries",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "India",
     "type": "stock",
@@ -156,7 +156,7 @@
   {
     "symbol": "DRREDDY.NS",
     "name": "Dr. Reddy's Laboratories",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "India",
     "type": "stock",
@@ -167,7 +167,7 @@
   {
     "symbol": "CIPLA.NS",
     "name": "Cipla Ltd.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "India",
     "type": "stock",
@@ -178,7 +178,7 @@
   {
     "symbol": "4523.T",
     "name": "Eisai Co., Ltd.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Japan",
     "type": "stock",
@@ -189,7 +189,7 @@
   {
     "symbol": "4502.T",
     "name": "Takeda Pharmaceutical Co.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Japan",
     "type": "stock",
@@ -200,7 +200,7 @@
   {
     "symbol": "4519.T",
     "name": "Chugai Pharmaceutical Co.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Japan",
     "type": "stock",
@@ -211,7 +211,7 @@
   {
     "symbol": "1093.HK",
     "name": "CSPC Pharmaceutical Group",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "China",
     "type": "stock",
@@ -222,7 +222,7 @@
   {
     "symbol": "1177.HK",
     "name": "Sino Biopharmaceutical Ltd.",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "China",
     "type": "stock",
@@ -233,7 +233,7 @@
   {
     "symbol": "2196.HK",
     "name": "Fosun Pharma",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "China",
     "type": "stock",
@@ -244,34 +244,34 @@
   {
     "symbol": "XBI",
     "name": "SPDR S&P Biotech ETF",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 164.55,
+    "price": 164.49,
     "currency": "USD",
-    "change_pct": 0.15
+    "change_pct": 0.12
   },
   {
     "symbol": "IBB",
     "name": "iShares Biotechnology ETF",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 228.15,
+    "price": 228.32,
     "currency": "USD",
-    "change_pct": 0.42
+    "change_pct": 0.5
   },
   {
     "symbol": "ARKG",
     "name": "ARK Genomic Revolution ETF",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 45.01,
+    "price": 45.36,
     "currency": "USD",
-    "change_pct": -2.05
+    "change_pct": -1.28
   }
 ]
