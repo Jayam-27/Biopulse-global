@@ -25,9 +25,9 @@
     "date": "2026-12-06",
     "live": true,
     "unit": "per bushel",
-    "price": 444.5,
+    "price": 460.25,
     "currency": "USX",
-    "change_pct": -4.15
+    "change_pct": -0.75
   },
   {
     "symbol": "ZS=F",
@@ -45,9 +45,9 @@
     "date": "2026-12-06",
     "live": true,
     "unit": "per bushel",
-    "price": 557.5,
+    "price": 584.5,
     "currency": "USX",
-    "change_pct": -5.35
+    "change_pct": -0.76
   },
   {
     "symbol": "HG=F",
@@ -55,9 +55,9 @@
     "date": "2026-12-06",
     "live": true,
     "unit": "per pound",
-    "price": 5.58,
+    "price": 5.66,
     "currency": "USD",
-    "change_pct": 0.02
+    "change_pct": 1.41
   },
   {
     "symbol": "SB=F",
@@ -65,8 +65,8 @@
     "date": "2026-12-06",
     "live": true,
     "unit": "per pound",
-    "price": 18.08,
+    "price": 18.04,
     "currency": "USX",
-    "change_pct": -0.39
+    "change_pct": -0.61
   }
 ]
