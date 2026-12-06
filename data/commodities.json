@@ -2,7 +2,7 @@
   {
     "symbol": "CL=F",
     "name": "Crude Oil (WTI)",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per barrel",
     "price": 83.15,
@@ -12,7 +12,7 @@
   {
     "symbol": "NG=F",
     "name": "Natural Gas",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per MMBtu",
     "price": 3.58,
@@ -22,7 +22,7 @@
   {
     "symbol": "ZC=F",
     "name": "Corn",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per bushel",
     "price": 444.5,
@@ -32,7 +32,7 @@
   {
     "symbol": "ZS=F",
     "name": "Soybeans",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per bushel",
     "price": 1258.0,
@@ -42,7 +42,7 @@
   {
     "symbol": "ZW=F",
     "name": "Wheat",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per bushel",
     "price": 557.5,
@@ -52,7 +52,7 @@
   {
     "symbol": "HG=F",
     "name": "Copper",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per pound",
     "price": 5.58,
@@ -62,7 +62,7 @@
   {
     "symbol": "SB=F",
     "name": "Sugar",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "live": true,
     "unit": "per pound",
     "price": 18.08,
