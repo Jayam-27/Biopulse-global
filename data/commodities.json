@@ -5,9 +5,9 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per barrel",
-    "price": 84.42,
+    "price": 81.98,
     "currency": "USD",
-    "change_pct": 0.27
+    "change_pct": -2.91
   },
   {
     "symbol": "NG=F",
@@ -15,9 +15,9 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per MMBtu",
-    "price": 3.54,
+    "price": 3.49,
     "currency": "USD",
-    "change_pct": 0.37
+    "change_pct": -1.58
   },
   {
     "symbol": "ZC=F",
@@ -25,9 +25,9 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per bushel",
-    "price": 461.75,
+    "price": 460.25,
     "currency": "USX",
-    "change_pct": 0.05
+    "change_pct": -0.38
   },
   {
     "symbol": "ZS=F",
@@ -35,9 +35,9 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per bushel",
-    "price": 1256.0,
+    "price": 1258.75,
     "currency": "USX",
-    "change_pct": -0.18
+    "change_pct": 0.18
   },
   {
     "symbol": "ZW=F",
@@ -45,7 +45,7 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per bushel",
-    "price": 582.25,
+    "price": 581.25,
     "currency": "USX",
     "change_pct": -0.21
   },
@@ -55,9 +55,9 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per pound",
-    "price": 5.59,
+    "price": 5.55,
     "currency": "USD",
-    "change_pct": -0.21
+    "change_pct": -0.79
   },
   {
     "symbol": "SB=F",
@@ -65,8 +65,8 @@
     "date": "2026-12-07",
     "live": true,
     "unit": "per pound",
-    "price": 18.04,
+    "price": 17.59,
     "currency": "USX",
-    "change_pct": -0.61
+    "change_pct": -2.49
   }
 ]
