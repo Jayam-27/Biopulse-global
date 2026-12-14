@@ -1,5 +1,27 @@
 [
   {
+    "id": "f272ed9e992e",
+    "title": "STAT+: ASH highlights: Incyte\u2019s \u2018989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+    "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-13",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+    "pinned": false
+  },
+  {
+    "id": "617ac8ab6068",
+    "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+    "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-13",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+    "pinned": false
+  },
+  {
     "id": "bfb875621e8a",
     "title": "STAT+: At ASH, excitement over Beam\u2019s sickle cell candidate and advances in multiple myeloma",
     "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
@@ -184,28 +206,6 @@
     "country": "US",
     "category": "Company News",
     "summary": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science.",
-    "pinned": false
-  },
-  {
-    "id": "3f5e45a36e40",
-    "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-    "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-11",
-    "country": "US",
-    "category": "Company News",
-    "summary": "A new name won\u2019t help hypermobile Ehlers-Danlos patients, write two doctors \u2014 including one with hEDS.",
-    "pinned": false
-  },
-  {
-    "id": "f11128ae8294",
-    "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
-    "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-11",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cWhat good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?\u201d writes Jeanne Briskin.",
     "pinned": false
   },
   {
