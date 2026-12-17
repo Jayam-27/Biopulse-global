@@ -1,5 +1,93 @@
 [
   {
+    "id": "4777812243d3",
+    "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+    "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Clinical Trials & Regulatory",
+    "summary": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+    "pinned": false
+  },
+  {
+    "id": "55277ae29a6f",
+    "title": "Opinion: Family medicine is a lifestyle specialty. Why don\u2019t medical schools see it that way?",
+    "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "When it comes to family medicine, \u201cmedical schools have a messaging problem.\u201d",
+    "pinned": false
+  },
+  {
+    "id": "56d65bf9f7d9",
+    "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
+    "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "\u201cInvisible disability has a cost that medical and social systems don't account for,\u201d writes Mariska Breland.",
+    "pinned": false
+  },
+  {
+    "id": "e44bae037e2c",
+    "title": "STAT+: Truth-squadding or smearing? Experts see a \u2018witch hunt\u2019 in AI scientific sleuthing",
+    "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
+    "pinned": false
+  },
+  {
+    "id": "69763d5b3d79",
+    "title": "How health insurers built a system that ensures they come out ahead",
+    "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "A STAT examination reveals how the nation\u2019s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
+    "pinned": false
+  },
+  {
+    "id": "4287c1438810",
+    "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
+    "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
+    "pinned": false
+  },
+  {
+    "id": "7bbf39706a3d",
+    "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
+    "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Company News",
+    "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
+    "pinned": false
+  },
+  {
+    "id": "8ce3a18467a6",
+    "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
+    "url": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-17",
+    "country": "US",
+    "category": "Policy",
+    "summary": "The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others.",
+    "pinned": false
+  },
+  {
     "id": "e8f892517a83",
     "title": "GSK gains COPD drug in buyout of stealthy startup",
     "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
@@ -132,83 +220,6 @@
     "pinned": false
   },
   {
-    "id": "86b5b8268a63",
-    "title": "Senate hearing puts pressure on whole-leaf kratom",
-    "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
-    "pinned": false
-  },
-  {
-    "id": "e2ad163dd91c",
-    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-    "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
-    "pinned": false
-  },
-  {
-    "id": "d5d75e9c9e09",
-    "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here\u2019s how we\u2019re fighting it",
-    "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cGetting the MMR vaccine is far safer than getting measles,\u201d writes Debra Bogen, Pennsylvania\u2019s secretary of health.",
-    "pinned": false
-  },
-  {
-    "id": "8dd1d26bf1d2",
-    "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-    "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cDoctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.\u201d",
-    "pinned": false
-  },
-  {
-    "id": "2927164913e3",
-    "title": "STAT+: Researchers lay bare AI\u2019s limitations in biology at an international machine learning conference",
-    "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
-    "pinned": false
-  },
-  {
-    "id": "b4b995115e15",
-    "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-    "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Policy",
-    "summary": "In recent weeks, Epic\u2019s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
-    "pinned": false
-  },
-  {
-    "id": "84d788820283",
-    "title": "STAT+: Best Biopharma CEO of 2026? It\u2019s no contest",
-    "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-16",
-    "country": "US",
-    "category": "Company News",
-    "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
-    "pinned": false
-  },
-  {
     "id": "bbf070e59855",
     "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
     "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
@@ -228,17 +239,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/4eoVQHFTAvljHZA3dtwvKrrS1WlgcrV7_wLUFGcZYWw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMwMTMxMDIyXzEuanBn.webp\" /></div></figure><p>While tulisokibart succeeded in Phase 3 testing, anal",
-    "pinned": false
-  },
-  {
-    "id": "99eb4ed3e1e5",
-    "title": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-    "url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-15",
-    "country": "US",
-    "category": "Clinical Trials & Regulatory",
-    "summary": "Highlights from the biggest hematology meeting of the year.",
     "pinned": false
   },
   {
