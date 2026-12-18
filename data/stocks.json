@@ -8,7 +8,7 @@
     "type": "stock",
     "price": 242.05,
     "currency": "USD",
-    "change_pct": 9.47
+    "change_pct": -1.28
   },
   {
     "symbol": "REGN",
@@ -41,7 +41,7 @@
     "type": "stock",
     "price": 154.56,
     "currency": "USD",
-    "change_pct": -0.44
+    "change_pct": -1.54
   },
   {
     "symbol": "LLY",
@@ -52,7 +52,7 @@
     "type": "stock",
     "price": 1325.0,
     "currency": "USD",
-    "change_pct": -0.38
+    "change_pct": 0.8
   },
   {
     "symbol": "PFE",
@@ -63,7 +63,7 @@
     "type": "stock",
     "price": 26.01,
     "currency": "USD",
-    "change_pct": 2.0
+    "change_pct": -0.12
   },
   {
     "symbol": "JNJ",
@@ -74,7 +74,7 @@
     "type": "stock",
     "price": 252.92,
     "currency": "USD",
-    "change_pct": -0.19
+    "change_pct": -0.82
   },
   {
     "symbol": "BIIB",
@@ -96,7 +96,7 @@
     "type": "stock",
     "price": 149.7,
     "currency": "USD",
-    "change_pct": 0.79
+    "change_pct": -0.0
   },
   {
     "symbol": "AZN",
@@ -107,7 +107,7 @@
     "type": "stock",
     "price": 175.7,
     "currency": "USD",
-    "change_pct": 1.22
+    "change_pct": -0.0
   },
   {
     "symbol": "ROG.SW",
@@ -129,7 +129,7 @@
     "type": "stock",
     "price": 48.23,
     "currency": "USD",
-    "change_pct": 0.84
+    "change_pct": 0.06
   },
   {
     "symbol": "SNY",
@@ -140,7 +140,7 @@
     "type": "stock",
     "price": 51.72,
     "currency": "USD",
-    "change_pct": 0.78
+    "change_pct": 0.02
   },
   {
     "symbol": "SUNPHARMA.NS",
@@ -149,9 +149,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 2075.0,
+    "price": 2170.8,
     "currency": "INR",
-    "change_pct": -0.18
+    "change_pct": 4.12
   },
   {
     "symbol": "DRREDDY.NS",
@@ -160,9 +160,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1395.1,
+    "price": 1385.7,
     "currency": "INR",
-    "change_pct": 1.76
+    "change_pct": -0.22
   },
   {
     "symbol": "CIPLA.NS",
@@ -171,9 +171,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1520.5,
+    "price": 1589.5,
     "currency": "INR",
-    "change_pct": 0.82
+    "change_pct": 4.06
   },
   {
     "symbol": "4523.T",
@@ -182,9 +182,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 5211.0,
+    "price": 5233.0,
     "currency": "JPY",
-    "change_pct": -0.29
+    "change_pct": 0.13
   },
   {
     "symbol": "4502.T",
@@ -193,9 +193,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 6790.0,
+    "price": 6787.0,
     "currency": "JPY",
-    "change_pct": -0.26
+    "change_pct": -0.31
   },
   {
     "symbol": "4519.T",
@@ -204,9 +204,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 7072.0,
+    "price": 7093.0,
     "currency": "JPY",
-    "change_pct": 0.57
+    "change_pct": 0.87
   },
   {
     "symbol": "1093.HK",
@@ -215,9 +215,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 8.43,
+    "price": 8.29,
     "currency": "HKD",
-    "change_pct": 2.12
+    "change_pct": 0.42
   },
   {
     "symbol": "1177.HK",
@@ -226,9 +226,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 6.25,
+    "price": 6.2,
     "currency": "HKD",
-    "change_pct": 3.14
+    "change_pct": 2.31
   },
   {
     "symbol": "2196.HK",
@@ -237,9 +237,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 15.44,
+    "price": 15.43,
     "currency": "HKD",
-    "change_pct": -0.39
+    "change_pct": -0.45
   },
   {
     "symbol": "XBI",
@@ -250,7 +250,7 @@
     "type": "etf",
     "price": 160.52,
     "currency": "USD",
-    "change_pct": 2.29
+    "change_pct": 0.11
   },
   {
     "symbol": "IBB",
@@ -261,7 +261,7 @@
     "type": "etf",
     "price": 221.78,
     "currency": "USD",
-    "change_pct": 1.56
+    "change_pct": -0.01
   },
   {
     "symbol": "ARKG",
@@ -272,6 +272,6 @@
     "type": "etf",
     "price": 46.66,
     "currency": "USD",
-    "change_pct": 5.49
+    "change_pct": 0.28
   }
 ]

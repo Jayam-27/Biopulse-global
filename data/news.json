@@ -1,5 +1,82 @@
 [
   {
+    "id": "aa6a9a7a5f6f",
+    "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab\u2019s future",
+    "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+    "source": "BioPharma Dive",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "<p>Genmab&rsquo;s revenue is mostly based on royalties. Now, three &ldquo;landmark&rdquo; studies have triggered a potential blockbuster turnaround.</p>",
+    "pinned": false
+  },
+  {
+    "id": "45e5e61654d2",
+    "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+    "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "\u201cWe still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,\u201d writes Patrick J. Kennedy.",
+    "pinned": false
+  },
+  {
+    "id": "4f8e773d4532",
+    "title": "Opinion: I\u2019m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Patients use chatbots to read their medical scans \u2014 but there are dangers here, a radiologist writes.",
+    "pinned": false
+  },
+  {
+    "id": "c87db7c8c84c",
+    "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+    "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
+    "pinned": false
+  },
+  {
+    "id": "a56cc953c826",
+    "title": "\u2018We have to fly off island for radiation and chemotherapy\u2019",
+    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "HONOLULU \u2014 Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai\u2018i, the ocean geography takes that to another level. Honolulu serves as a medical&#8230;",
+    "pinned": false
+  },
+  {
+    "id": "3ff4d2d67769",
+    "title": "In Hawai\u02bbi, a dire shortage of clinical trials leaves some cancer patients with few options",
+    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Clinical Trials & Regulatory",
+    "summary": "For cancer patients in Hawai\u02bbi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+    "pinned": false
+  },
+  {
+    "id": "a84a320457fd",
+    "title": "How influencers twisted the \u2018sunscreen paradox\u2019 into a false cancer scare",
+    "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
+    "pinned": false
+  },
+  {
     "id": "2efaa7da1a9c",
     "title": "Moderna, Merck vaccine shows \u2018early signal\u2019 of activity in bladder cancer",
     "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
@@ -121,72 +198,6 @@
     "pinned": false
   },
   {
-    "id": "55277ae29a6f",
-    "title": "Opinion: Family medicine is a lifestyle specialty. Why don\u2019t medical schools see it that way?",
-    "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "When it comes to family medicine, \u201cmedical schools have a messaging problem.\u201d",
-    "pinned": false
-  },
-  {
-    "id": "56d65bf9f7d9",
-    "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-    "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cInvisible disability has a cost that medical and social systems don't account for,\u201d writes Mariska Breland.",
-    "pinned": false
-  },
-  {
-    "id": "e44bae037e2c",
-    "title": "STAT+: Truth-squadding or smearing? Experts see a \u2018witch hunt\u2019 in AI scientific sleuthing",
-    "url": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished.",
-    "pinned": false
-  },
-  {
-    "id": "69763d5b3d79",
-    "title": "How health insurers built a system that ensures they come out ahead",
-    "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "A STAT examination reveals how the nation\u2019s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
-    "pinned": false
-  },
-  {
-    "id": "4287c1438810",
-    "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-    "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
-    "pinned": false
-  },
-  {
-    "id": "7bbf39706a3d",
-    "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-    "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
-    "pinned": false
-  },
-  {
     "id": "e8f892517a83",
     "title": "GSK gains COPD drug in buyout of stealthy startup",
     "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
@@ -261,17 +272,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/4eoVQHFTAvljHZA3dtwvKrrS1WlgcrV7_wLUFGcZYWw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMwMTMxMDIyXzEuanBn.webp\" /></div></figure><p>While tulisokibart succeeded in Phase 3 testing, anal",
-    "pinned": false
-  },
-  {
-    "id": "4ab832b5f30d",
-    "title": "Oruka hits \u2018home run\u2019 as psoriasis drug shows potential for once-yearly dosing",
-    "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-    "source": "BioPharma Dive",
-    "date": "2026-12-14",
-    "country": "US",
-    "category": "Company News",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/-VJqYiEfcoBd7qksclMxxfyJncEOUGAsA4I3KzG8Vpc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzM4Mzc0MDE5LmpwZw==.webp\" /></div></figure><p>New study results surpassed Wall Street expectations ",
     "pinned": false
   }
 ]
