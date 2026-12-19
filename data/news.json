@@ -44,6 +44,17 @@
     "pinned": false
   },
   {
+    "id": "f1e45a17fbea",
+    "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare\u2019s Brian Thompson",
+    "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-18",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+    "pinned": false
+  },
+  {
     "id": "cfc1a0d8a022",
     "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
     "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
@@ -217,17 +228,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
-    "pinned": false
-  },
-  {
-    "id": "ddc7af313524",
-    "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
-    "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-17",
-    "country": "US",
-    "category": "Company News",
-    "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis \u201cmisused\u201d it.",
     "pinned": false
   },
   {
