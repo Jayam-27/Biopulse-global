@@ -1,5 +1,71 @@
 [
   {
+    "id": "10ebe399d343",
+    "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+    "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "\u201cThe debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.\u201d",
+    "pinned": false
+  },
+  {
+    "id": "7c15d895dde7",
+    "title": "Opinion: Incarcerated people should have the right to die",
+    "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Company News",
+    "summary": "\u201cSurviving in prison is hard; dying in prison is harder,\u201d writes Patrick Irving, who is currently incarcerated.",
+    "pinned": false
+  },
+  {
+    "id": "2db481bc063e",
+    "title": "STAT+: 3 psychedelics issues to watch in 2027",
+    "url": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Next year is expected to be a major turning point for psychedelics. Here are the issues we'll be watching.",
+    "pinned": false
+  },
+  {
+    "id": "559d0276726a",
+    "title": "STAT+: The keys to staving off Alzheimer\u2019s? You can pay to find out",
+    "url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Brain health has become a business, catering to people eager to avoid developing Alzheimer\u2019s, but some experts worry that companies are taking advantage of people with inflated claims.",
+    "pinned": false
+  },
+  {
+    "id": "a677dea97beb",
+    "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
+    "url": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Hannah Neprash, a health economist, on why the challenge facing health insurers: deciding how much to pay for clinical AI.",
+    "pinned": false
+  },
+  {
+    "id": "2b51d167054d",
+    "title": "Science critics have seized on the \u2018Great AI Audit\u2019 of research papers to sow public doubt",
+    "url": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-21",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Science skeptics have seized on the findings of AI sleuths to try to undermine public faith in vaccines and mRNA",
+    "pinned": false
+  },
+  {
     "id": "b26d47531baf",
     "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
     "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
@@ -140,72 +206,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market",
-    "pinned": false
-  },
-  {
-    "id": "2123f1adfdb6",
-    "title": "JAMA expresses concern over \u2018Havana syndrome\u2019 investigations",
-    "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted,\u00a0JAMA published an expression of concern.",
-    "pinned": false
-  },
-  {
-    "id": "45e5e61654d2",
-    "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
-    "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cWe still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,\u201d writes Patrick J. Kennedy.",
-    "pinned": false
-  },
-  {
-    "id": "4f8e773d4532",
-    "title": "Opinion: I\u2019m a radiologist. Before you upload your MRI to an AI chatbot, read this",
-    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Patients use chatbots to read their medical scans \u2014 but there are dangers here, a radiologist writes.",
-    "pinned": false
-  },
-  {
-    "id": "c87db7c8c84c",
-    "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
-    "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Company News",
-    "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
-    "pinned": false
-  },
-  {
-    "id": "a56cc953c826",
-    "title": "\u2018We have to fly off island for radiation and chemotherapy\u2019",
-    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai\u2018i, the ocean geography takes that to another level. Three patients share their stories.",
-    "pinned": false
-  },
-  {
-    "id": "3ff4d2d67769",
-    "title": "In Hawai\u02bbi, a dire shortage of clinical trials leaves some cancer patients with few options",
-    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Clinical Trials & Regulatory",
-    "summary": "For cancer patients in Hawai\u02bbi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
     "pinned": false
   },
   {
