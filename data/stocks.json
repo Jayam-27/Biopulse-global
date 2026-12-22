@@ -8,7 +8,7 @@
     "type": "stock",
     "price": 245.66,
     "currency": "USD",
-    "change_pct": 2.15
+    "change_pct": 0.48
   },
   {
     "symbol": "REGN",
@@ -30,7 +30,7 @@
     "type": "stock",
     "price": 524.14,
     "currency": "USD",
-    "change_pct": -0.27
+    "change_pct": 0.04
   },
   {
     "symbol": "GILD",
@@ -41,7 +41,7 @@
     "type": "stock",
     "price": 155.66,
     "currency": "USD",
-    "change_pct": -0.58
+    "change_pct": 0.15
   },
   {
     "symbol": "LLY",
@@ -52,7 +52,7 @@
     "type": "stock",
     "price": 1314.47,
     "currency": "USD",
-    "change_pct": -0.23
+    "change_pct": -0.1
   },
   {
     "symbol": "PFE",
@@ -63,7 +63,7 @@
     "type": "stock",
     "price": 26.11,
     "currency": "USD",
-    "change_pct": 0.97
+    "change_pct": -0.15
   },
   {
     "symbol": "JNJ",
@@ -74,7 +74,7 @@
     "type": "stock",
     "price": 254.43,
     "currency": "USD",
-    "change_pct": 0.01
+    "change_pct": -0.06
   },
   {
     "symbol": "BIIB",
@@ -96,7 +96,7 @@
     "type": "stock",
     "price": 146.82,
     "currency": "USD",
-    "change_pct": -1.35
+    "change_pct": 0.56
   },
   {
     "symbol": "AZN",
@@ -107,7 +107,7 @@
     "type": "stock",
     "price": 173.85,
     "currency": "USD",
-    "change_pct": 0.34
+    "change_pct": -0.62
   },
   {
     "symbol": "ROG.SW",
@@ -129,7 +129,7 @@
     "type": "stock",
     "price": 47.78,
     "currency": "USD",
-    "change_pct": -0.46
+    "change_pct": -0.04
   },
   {
     "symbol": "SNY",
@@ -140,7 +140,7 @@
     "type": "stock",
     "price": 52.29,
     "currency": "USD",
-    "change_pct": 1.24
+    "change_pct": -0.2
   },
   {
     "symbol": "SUNPHARMA.NS",
@@ -149,9 +149,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 2140.7,
+    "price": 2150.0,
     "currency": "INR",
-    "change_pct": -0.8
+    "change_pct": -0.37
   },
   {
     "symbol": "DRREDDY.NS",
@@ -160,9 +160,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1325.3,
+    "price": 1321.2,
     "currency": "INR",
-    "change_pct": 0.02
+    "change_pct": -0.29
   },
   {
     "symbol": "CIPLA.NS",
@@ -171,9 +171,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1518.5,
+    "price": 1513.4,
     "currency": "INR",
-    "change_pct": -0.67
+    "change_pct": -1.01
   },
   {
     "symbol": "4523.T",
@@ -182,9 +182,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 5266.0,
+    "price": 5254.0,
     "currency": "JPY",
-    "change_pct": 2.45
+    "change_pct": 2.22
   },
   {
     "symbol": "4502.T",
@@ -193,9 +193,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 6965.0,
+    "price": 6993.0,
     "currency": "JPY",
-    "change_pct": 2.05
+    "change_pct": 2.46
   },
   {
     "symbol": "4519.T",
@@ -204,9 +204,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 7320.0,
+    "price": 7322.0,
     "currency": "JPY",
-    "change_pct": 2.71
+    "change_pct": 2.74
   },
   {
     "symbol": "1093.HK",
@@ -215,9 +215,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 8.19,
+    "price": 8.26,
     "currency": "HKD",
-    "change_pct": -1.03
+    "change_pct": -0.24
   },
   {
     "symbol": "1177.HK",
@@ -226,9 +226,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 6.36,
+    "price": 6.32,
     "currency": "HKD",
-    "change_pct": 0.47
+    "change_pct": -0.16
   },
   {
     "symbol": "2196.HK",
@@ -250,7 +250,7 @@
     "type": "etf",
     "price": 158.12,
     "currency": "USD",
-    "change_pct": -0.32
+    "change_pct": -0.19
   },
   {
     "symbol": "IBB",
@@ -261,7 +261,7 @@
     "type": "etf",
     "price": 220.98,
     "currency": "USD",
-    "change_pct": 0.08
+    "change_pct": -0.23
   },
   {
     "symbol": "ARKG",
@@ -272,6 +272,6 @@
     "type": "etf",
     "price": 47.76,
     "currency": "USD",
-    "change_pct": 1.38
+    "change_pct": -0.44
   }
 ]
