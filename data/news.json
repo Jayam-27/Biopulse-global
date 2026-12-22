@@ -1,5 +1,38 @@
 [
   {
+    "id": "28349d6cda15",
+    "title": "AstraZeneca axes bispecific cancer drug in research setback",
+    "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+    "source": "BioPharma Dive",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Fjzr5kjcLeZ_A2pzstCyxTNQnZ-ZrmOt89UiifKXUfo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yREI1VzA4LmpwZw==.webp\" /></div></figure><p>The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; one ",
+    "pinned": false
+  },
+  {
+    "id": "4e3735f90270",
+    "title": "Vertex\u2019s muscular dystrophy drug receives mixed reception on Wall Street",
+    "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+    "source": "BioPharma Dive",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "<p>After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers.</p>",
+    "pinned": false
+  },
+  {
+    "id": "05dfc584585d",
+    "title": "Gilead\u2019s multiple myeloma cell therapy approved by FDA",
+    "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+    "source": "BioPharma Dive",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/X3sV_EXvyvsvpYIxmtC_tj_n9c7XBDYmBNLrkm5EaVE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jYXItdF9jYW5jZXJfY2VsbF90aGVyYXB5LmpwZw==.webp\" /></div></figure><p>Secured through a nearly $8 billion buyout, Zendd",
+    "pinned": false
+  },
+  {
     "id": "f890aeab9004",
     "title": "3 numbers showing what\u2019s at stake if China biotech deals are stifled",
     "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
@@ -8,6 +41,94 @@
     "country": "US",
     "category": "Company News",
     "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/jj8FX-XTa9GbemskqhZJggUe2b6RxuEXIRJasub0ES0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjkwNTY0NTAzLmpwZw==.webp\" /></div></figure><p>As U.S. companies license promising drugs from Chines",
+    "pinned": false
+  },
+  {
+    "id": "4a4795f023c1",
+    "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+    "url": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
+    "pinned": false
+  },
+  {
+    "id": "1da4e789b06e",
+    "title": "STAT+: CDC releases plan to eliminate measles again \u2014 but says it will take years",
+    "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
+    "pinned": false
+  },
+  {
+    "id": "0144a8b7e60d",
+    "title": "STAT+: Money, access, power: The MEHA summit",
+    "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Everyone wanted RFK Jr.'s ear at an unusual summit at Trump's golf club, and more from STAT's D.C. Diagnosis newsletter.",
+    "pinned": false
+  },
+  {
+    "id": "031901e3a0cc",
+    "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+    "url": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "The Trump administration moves against another harm reduction effort, this time one of two supervised drug consumption sites in the U.S.",
+    "pinned": false
+  },
+  {
+    "id": "86c3b9517672",
+    "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+    "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates\u00a0in China.",
+    "pinned": false
+  },
+  {
+    "id": "64025c49b6b1",
+    "title": "Deaths caused by infectious diseases are falling, study reports",
+    "url": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023.",
+    "pinned": false
+  },
+  {
+    "id": "6dc7dc68e871",
+    "title": "STAT+: HHS watchdog probes Epic over information blocking",
+    "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Company News",
+    "summary": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
+    "pinned": false
+  },
+  {
+    "id": "b7a62436bd5f",
+    "title": "STAT+: Pharmalittle: We\u2019re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-22",
+    "country": "US",
+    "category": "Clinical Trials & Regulatory",
+    "summary": "The FDA greenlighted Gilead\u2019s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
     "pinned": false
   },
   {
@@ -45,7 +166,7 @@
   },
   {
     "id": "cad532afea29",
-    "title": "STAT+: Dems probe conflicts of interest on influential preventive services panel",
+    "title": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
     "url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
     "source": "STAT News",
     "date": "2026-12-22",
@@ -85,28 +206,6 @@
     "country": "US",
     "category": "Company News",
     "summary": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes.",
-    "pinned": false
-  },
-  {
-    "id": "97a0999176d1",
-    "title": "STAT+: The 3 major health care fights to watch in 2027",
-    "url": "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-22",
-    "country": "US",
-    "category": "Policy",
-    "summary": "STAT reveals how Democrats will approach the biggest health policy fights of 2027.",
-    "pinned": false
-  },
-  {
-    "id": "c337f9b5faae",
-    "title": "STAT+: Federal investigators ramp up scrutiny of Epic\u2019s alleged information blocking practices",
-    "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-22",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "Federal agencies appear to be intensifying their scrutiny of the business practices of electronic health records giant Epic Systems, according to multiple sources.",
     "pinned": false
   },
   {
@@ -165,72 +264,6 @@
     "pinned": false
   },
   {
-    "id": "d278cc8a2fb4",
-    "title": "NIH launches first long Covid drug trial for young people",
-    "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Clinical Trials & Regulatory",
-    "summary": "Long Covid patients have been calling for more clinical trials for years. The hope for this one is that an addiction treatment will decrease inflammation and thus fatigue.",
-    "pinned": false
-  },
-  {
-    "id": "ec0891a63496",
-    "title": "STAT+: Employers make a \u2018deal with the devil,\u2019 and Humana cuts ties with NaviHealth",
-    "url": "https://www.statnews.com/2026/12/21/workplace-health-insurance-loopholes-unitedhealth-updates-health-care-inc/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Company News",
-    "summary": "We examine the shortcoming of workplace health insurance, and Humana breaks up with NaviHealth.",
-    "pinned": false
-  },
-  {
-    "id": "8f154e92950d",
-    "title": "STAT+: FDA raises concerns about bias with Praxis trial",
-    "url": "https://www.statnews.com/2026/12/21/biotech-news-fda-raises-concerns-about-praxis-trial-bias/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "The FDA rejected Praxis Precision Medicines' epilepsy therapy, and it's now released the complete response letter to that lays out the reasons for the rejection.",
-    "pinned": false
-  },
-  {
-    "id": "e9ed5ba33fd0",
-    "title": "New cases of the coronavirus MERS confirmed in China, raising questions about spread",
-    "url": "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Company News",
-    "summary": "China authorities confirmed three unusual MERS infections in the northwestern city of Urumqi, raising questions about how the virus reached the area.",
-    "pinned": false
-  },
-  {
-    "id": "6726e7410839",
-    "title": "STAT+: Pharmalittle: We\u2019re reading about FDA plans for clinical trials, an agency hiring spree, and more",
-    "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Clinical Trials & Regulatory",
-    "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines",
-    "pinned": false
-  },
-  {
-    "id": "10ebe399d343",
-    "title": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
-    "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-21",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "\u201cThe debate over diversity, equity, and inclusion in medicine is missing a commonsense idea.\u201d",
-    "pinned": false
-  },
-  {
     "id": "12d6b6e5f501",
     "title": "Novo to undercut Lilly on price with new obesity drug",
     "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
@@ -239,39 +272,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/kHhsFyCYAMY7467lyMCsCUrvm0v-RgxZ8hpYfoITflc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU4MzA1MjkxLmpwZw==.webp\" /></div></figure><p>Glemway, which the FDA approved Thursday, couldn&rsqu",
-    "pinned": false
-  },
-  {
-    "id": "b503b884ff32",
-    "title": "This week in charts: Which biotech VCs team up the most?",
-    "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
-    "source": "BioPharma Dive",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/noY6Oanv5v-_yDQZKEqBBDkEKvecYGoj9vaCkgyW_q0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMjgxODMyMjUyX20yY2w4SnouanBn.webp\" /></div></figure><p>BioPharma Dive has been tracking investment a",
-    "pinned": false
-  },
-  {
-    "id": "0df4806b605d",
-    "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
-    "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
-    "source": "BioPharma Dive",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Company News",
-    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/idsdMAHsPbXObDUtQW2qRG7uveBUVv6HCTn9NTtlDOI/g:nowe:0:0/c:1207:682/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgzOTIxNzkzLmpwZw==.webp\" /></div></figure><p>Tenaya aims to partner two heart dis",
-    "pinned": false
-  },
-  {
-    "id": "aa6a9a7a5f6f",
-    "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab\u2019s future",
-    "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-    "source": "BioPharma Dive",
-    "date": "2026-12-18",
-    "country": "US",
-    "category": "Funding & M&A",
-    "summary": "<p>Genmab&rsquo;s revenue is mostly based on royalties. Now, three &ldquo;landmark&rdquo; studies have triggered a potential blockbuster turnaround.</p>",
     "pinned": false
   }
 ]
