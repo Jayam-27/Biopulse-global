@@ -149,9 +149,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 2148.9,
+    "price": 2130.5,
     "currency": "INR",
-    "change_pct": -0.15
+    "change_pct": -1.01
   },
   {
     "symbol": "DRREDDY.NS",
@@ -160,9 +160,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1335.0,
+    "price": 1329.5,
     "currency": "INR",
-    "change_pct": -0.66
+    "change_pct": -1.07
   },
   {
     "symbol": "CIPLA.NS",
@@ -171,9 +171,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1546.7,
+    "price": 1536.6,
     "currency": "INR",
-    "change_pct": -0.71
+    "change_pct": -1.35
   },
   {
     "symbol": "4523.T",
@@ -182,9 +182,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 5255.0,
+    "price": 5240.0,
     "currency": "JPY",
-    "change_pct": 0.61
+    "change_pct": 0.33
   },
   {
     "symbol": "4502.T",
@@ -193,9 +193,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 6977.0,
+    "price": 7018.0,
     "currency": "JPY",
-    "change_pct": 0.69
+    "change_pct": 1.28
   },
   {
     "symbol": "4519.T",
@@ -204,9 +204,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 7260.0,
+    "price": 7273.0,
     "currency": "JPY",
-    "change_pct": 0.11
+    "change_pct": 0.29
   },
   {
     "symbol": "1093.HK",
@@ -215,9 +215,9 @@
     "live": true,
     "country": "China",
     "type": "stock",
-    "price": 8.34,
+    "price": 8.36,
     "currency": "HKD",
-    "change_pct": 1.46
+    "change_pct": 1.76
   },
   {
     "symbol": "1177.HK",
