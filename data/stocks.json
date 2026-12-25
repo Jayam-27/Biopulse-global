@@ -182,9 +182,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 5216.0,
+    "price": 5213.0,
     "currency": "JPY",
-    "change_pct": -0.61
+    "change_pct": -0.67
   },
   {
     "symbol": "4502.T",
@@ -193,9 +193,9 @@
     "live": true,
     "country": "Japan",
     "type": "stock",
-    "price": 6975.0,
+    "price": 6962.0,
     "currency": "JPY",
-    "change_pct": -0.13
+    "change_pct": -0.32
   },
   {
     "symbol": "4519.T",

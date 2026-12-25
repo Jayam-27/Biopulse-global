@@ -15,9 +15,9 @@
     "date": "2026-12-25",
     "live": true,
     "unit": "per MMBtu",
-    "price": 3.12,
+    "price": 3.44,
     "currency": "USD",
-    "change_pct": -0.92
+    "change_pct": 9.19
   },
   {
     "symbol": "ZC=F",
@@ -35,9 +35,9 @@
     "date": "2026-12-25",
     "live": true,
     "unit": "per bushel",
-    "price": 1276.5,
+    "price": 1279.0,
     "currency": "USX",
-    "change_pct": -0.78
+    "change_pct": -0.58
   },
   {
     "symbol": "ZW=F",
@@ -55,9 +55,9 @@
     "date": "2026-12-25",
     "live": true,
     "unit": "per pound",
-    "price": 5.51,
+    "price": 5.45,
     "currency": "USD",
-    "change_pct": 0.02
+    "change_pct": -1.04
   },
   {
     "symbol": "SB=F",
