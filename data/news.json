@@ -1,5 +1,60 @@
 [
   {
+    "id": "2cda574730b7",
+    "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+    "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "country": "US",
+    "category": "Company News",
+    "summary": "\u201cAccess to electrolysis therapy for hirsutism should not be contingent on financial privilege.\u201d",
+    "pinned": false
+  },
+  {
+    "id": "22a2f39c3001",
+    "title": "Opinion: HIV prevention is being held back by American health policy",
+    "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "\u201cHIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.\u201d",
+    "pinned": false
+  },
+  {
+    "id": "10e61ffd56e5",
+    "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+    "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "country": "US",
+    "category": "Policy",
+    "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+    "pinned": false
+  },
+  {
+    "id": "9c3a8f37c5f2",
+    "title": "STAT+: 3 major trends to watch in telehealth",
+    "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "country": "US",
+    "category": "Policy",
+    "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+    "pinned": false
+  },
+  {
+    "id": "1ecbd2afc19c",
+    "title": "We wish we\u2019d written that: STAT staffers share their favorite stories of 2026",
+    "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-28",
+    "country": "US",
+    "category": "Company News",
+    "summary": "STAT staffers are sharing their favorite stories of 2026 \u2014 that they wish they had written.",
+    "pinned": false
+  },
+  {
     "id": "30305a46ec73",
     "title": "STAT+: AI chatbots can give safe medical advice \u2014 until they get pushback",
     "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
@@ -140,61 +195,6 @@
     "country": "US",
     "category": "Funding & M&A",
     "summary": "Roche will invest in Germany again after putting investment decisions in the country \u200con hold over government policies aimed at cutting health care costs",
-    "pinned": false
-  },
-  {
-    "id": "29c6819e1e7a",
-    "title": "Opinion: STAT+: Japan\u2019s risky experiment in regenerative medicine oversight is no model for the U.S.",
-    "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "\u201cNot only is this risky for Japan, but also its system has global reverberations,\u201d writes STAT Lab Dish columnist Paul Knoepfler.",
-    "pinned": false
-  },
-  {
-    "id": "2b61190487bd",
-    "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
-    "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
-    "pinned": false
-  },
-  {
-    "id": "acf88ea6dbbd",
-    "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
-    "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
-    "pinned": false
-  },
-  {
-    "id": "27ac887e9392",
-    "title": "3 numbers to watch in the struggle against chronic disease",
-    "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
-    "pinned": false
-  },
-  {
-    "id": "5aee6fc7031c",
-    "title": "STAT\u2019s most memorable photos of 2026",
-    "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of&#8230;",
     "pinned": false
   },
   {
