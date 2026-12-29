@@ -6,9 +6,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 234.82,
+    "price": 251.0,
     "currency": "USD",
-    "change_pct": 0.82
+    "change_pct": 7.63
   },
   {
     "symbol": "REGN",
@@ -17,9 +17,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 1040.0,
+    "price": 1048.05,
     "currency": "USD",
-    "change_pct": 0.0
+    "change_pct": 0.77
   },
   {
     "symbol": "VRTX",
@@ -28,9 +28,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 522.51,
+    "price": 522.24,
     "currency": "USD",
-    "change_pct": 0.0
+    "change_pct": -0.05
   },
   {
     "symbol": "GILD",
@@ -39,9 +39,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 165.6,
+    "price": 165.89,
     "currency": "USD",
-    "change_pct": -0.25
+    "change_pct": 0.14
   },
   {
     "symbol": "LLY",
@@ -50,9 +50,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 1346.24,
+    "price": 1350.39,
     "currency": "USD",
-    "change_pct": 0.05
+    "change_pct": 0.31
   },
   {
     "symbol": "PFE",
@@ -61,9 +61,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 26.72,
+    "price": 26.67,
     "currency": "USD",
-    "change_pct": 0.05
+    "change_pct": -0.22
   },
   {
     "symbol": "JNJ",
@@ -72,9 +72,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 259.13,
+    "price": 259.8,
     "currency": "USD",
-    "change_pct": -0.04
+    "change_pct": 0.26
   },
   {
     "symbol": "BIIB",
@@ -83,9 +83,9 @@
     "live": true,
     "country": "US",
     "type": "stock",
-    "price": 303.62,
+    "price": 305.87,
     "currency": "USD",
-    "change_pct": -0.27
+    "change_pct": 0.74
   },
   {
     "symbol": "NVS",
@@ -94,9 +94,9 @@
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 151.92,
+    "price": 151.08,
     "currency": "USD",
-    "change_pct": -0.0
+    "change_pct": -0.55
   },
   {
     "symbol": "AZN",
@@ -105,9 +105,9 @@
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 178.18,
+    "price": 176.7,
     "currency": "USD",
-    "change_pct": -0.0
+    "change_pct": -0.83
   },
   {
     "symbol": "ROG.SW",
@@ -127,9 +127,9 @@
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 49.47,
+    "price": 49.08,
     "currency": "USD",
-    "change_pct": 0.0
+    "change_pct": -0.79
   },
   {
     "symbol": "SNY",
@@ -138,9 +138,9 @@
     "live": true,
     "country": "Europe",
     "type": "stock",
-    "price": 53.48,
+    "price": 53.69,
     "currency": "USD",
-    "change_pct": -0.0
+    "change_pct": 0.39
   },
   {
     "symbol": "SUNPHARMA.NS",
@@ -248,9 +248,9 @@
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 155.3,
+    "price": 154.72,
     "currency": "USD",
-    "change_pct": -0.04
+    "change_pct": -0.41
   },
   {
     "symbol": "IBB",
@@ -259,9 +259,9 @@
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 220.68,
+    "price": 220.34,
     "currency": "USD",
-    "change_pct": -0.32
+    "change_pct": -0.18
   },
   {
     "symbol": "ARKG",
@@ -270,8 +270,8 @@
     "live": true,
     "country": "Global",
     "type": "etf",
-    "price": 45.13,
+    "price": 45.27,
     "currency": "USD",
-    "change_pct": 0.12
+    "change_pct": 0.31
   }
 ]
