@@ -1,5 +1,49 @@
 [
   {
+    "id": "c739d14fb574",
+    "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+    "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-30",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+    "pinned": false
+  },
+  {
+    "id": "21d667901b9e",
+    "title": "Opinion: STAT readers\u2019 hottest takes on medicine in 2026",
+    "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-30",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "Perhaps turmoil in health care and scientific funding might be \u201cthe proverbial chest pain that lands the people in the ER,\u201d writes a STAT reader.",
+    "pinned": false
+  },
+  {
+    "id": "bb0be95f6ffe",
+    "title": "Opinion: How the U.S. medical school association thinks about AI",
+    "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-30",
+    "country": "US",
+    "category": "Company News",
+    "summary": "\u201cEducators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,\u201d write AAMC leaders.",
+    "pinned": false
+  },
+  {
+    "id": "314d40e97b4c",
+    "title": "8 charts that show just how broken the U.S. health insurance system really is",
+    "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-30",
+    "country": "US",
+    "category": "Funding & M&A",
+    "summary": "STAT's \u201cOut of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+    "pinned": false
+  },
+  {
     "id": "accbf86f428c",
     "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
     "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
@@ -121,28 +165,6 @@
     "pinned": false
   },
   {
-    "id": "6a49d2468fbf",
-    "title": "Opinion: Women\u2019s health needs more than recognition. It needs science",
-    "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-24",
-    "country": "US",
-    "category": "Company News",
-    "summary": "Advancing women\u2019s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
-    "pinned": false
-  },
-  {
-    "id": "ed7de8522a00",
-    "title": "STAT+: Inside Ron Wyden\u2019s evolution on \u2018Medicare for All\u2019",
-    "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-24",
-    "country": "US",
-    "category": "Policy",
-    "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
-    "pinned": false
-  },
-  {
     "id": "efd381c9d66c",
     "title": "Compass\u2019 closely watched psychedelic medicine to get speedy FDA review",
     "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
@@ -173,28 +195,6 @@
     "country": "US",
     "category": "Clinical Trials & Regulatory",
     "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/idsdMAHsPbXObDUtQW2qRG7uveBUVv6HCTn9NTtlDOI/g:nowe:0:0/c:1207:682/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgzOTIxNzkzLmpwZw==.webp\" /></div></figure><p>The appearance of a severe neurologi",
-    "pinned": false
-  },
-  {
-    "id": "8ffb746956fc",
-    "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
-    "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
-    "pinned": false
-  },
-  {
-    "id": "e9875d5bb128",
-    "title": "New vaccine tested in mice may prevent stomach cancer",
-    "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-23",
-    "country": "US",
-    "category": "Company News",
-    "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
     "pinned": false
   },
   {
