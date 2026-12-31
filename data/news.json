@@ -1,5 +1,49 @@
 [
   {
+    "id": "7bf8f3cecc1a",
+    "title": "STAT+: Inside one doctor\u2019s efforts to preserve the lost art of breech births",
+    "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-31",
+    "country": "US",
+    "category": "Company News",
+    "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+    "pinned": false
+  },
+  {
+    "id": "17ac89bde933",
+    "title": "Opinion: The most-read First Opinions of 2026",
+    "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-31",
+    "country": "US",
+    "category": "Company News",
+    "summary": "STAT\u2019s most read First Opinion essay of 2026 was no surprise.",
+    "pinned": false
+  },
+  {
+    "id": "c0f9bdc01076",
+    "title": "STAT+: The top medical advances of 2026",
+    "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-31",
+    "country": "US",
+    "category": "Company News",
+    "summary": "By any measure, 2026 was a banner year for medical innovation.",
+    "pinned": false
+  },
+  {
+    "id": "5c640b7ffae3",
+    "title": "3 trends to watch in trust in science",
+    "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+    "source": "STAT News",
+    "date": "2026-12-31",
+    "country": "US",
+    "category": "Company News",
+    "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+    "pinned": false
+  },
+  {
     "id": "c739d14fb574",
     "title": "STAT+: 3 key issues to watch at the FDA in 2027",
     "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
@@ -118,50 +162,6 @@
     "country": "US",
     "category": "Policy",
     "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
-    "pinned": false
-  },
-  {
-    "id": "9c3a8f37c5f2",
-    "title": "STAT+: 3 major trends to watch in telehealth",
-    "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-28",
-    "country": "US",
-    "category": "Policy",
-    "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
-    "pinned": false
-  },
-  {
-    "id": "1ecbd2afc19c",
-    "title": "We wish we\u2019d written that: STAT staffers share their favorite stories of 2026",
-    "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-28",
-    "country": "US",
-    "category": "Company News",
-    "summary": "STAT staffers are sharing their favorite stories of 2026 \u2014 that they wish they had written.",
-    "pinned": false
-  },
-  {
-    "id": "30305a46ec73",
-    "title": "STAT+: AI chatbots can give safe medical advice \u2014 until they get pushback",
-    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-24",
-    "country": "US",
-    "category": "Policy",
-    "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
-    "pinned": false
-  },
-  {
-    "id": "d87323a8b7d3",
-    "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
-    "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
-    "source": "STAT News",
-    "date": "2026-12-24",
-    "country": "US",
-    "category": "Company News",
-    "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
     "pinned": false
   },
   {
