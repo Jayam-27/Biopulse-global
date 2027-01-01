@@ -149,9 +149,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 2135.3,
+    "price": 2139.0,
     "currency": "INR",
-    "change_pct": -0.22
+    "change_pct": -0.05
   },
   {
     "symbol": "DRREDDY.NS",
@@ -160,9 +160,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1316.3,
+    "price": 1313.8,
     "currency": "INR",
-    "change_pct": 0.1
+    "change_pct": -0.09
   },
   {
     "symbol": "CIPLA.NS",
@@ -171,9 +171,9 @@
     "live": true,
     "country": "India",
     "type": "stock",
-    "price": 1489.0,
+    "price": 1482.1,
     "currency": "INR",
-    "change_pct": -1.0
+    "change_pct": -1.46
   },
   {
     "symbol": "4523.T",
